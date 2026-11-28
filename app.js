@@ -16,7 +16,7 @@
   const state = { tapes: [], cur: null, page: 0, busy: false, pages: {} };
 
   /* ---------- load tapes.json (needs a server: browsers block fetch on file://) ---------- */
-  fetch("tapes.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  fetch("tapes.json", { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(() => {
       els.notice.hidden = false;
@@ -58,7 +58,7 @@
   async function getPages(t) {
     if (state.pages[t.key]) return state.pages[t.key];
     try {
-      const r = await fetch(t.source);
+      const r = await fetch(t.source, { cache: "no-cache" });
       if (!r.ok) throw new Error(r.status);
       state.pages[t.key] = MD.pages(await r.text(), t.split);
     } catch (e) {
