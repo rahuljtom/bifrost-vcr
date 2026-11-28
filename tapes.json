@@ -29,6 +29,14 @@
       "type": "doc",
       "source": "content/part2.md",
       "split": "h2"
+    },
+    {
+      "key": 4,
+      "name": "THE FIRST CUT",
+      "short": "FIRST CUT",
+      "color": "#5B6B72",
+      "type": "video",
+      "file": "assets/first-cut.mp4"
     }
   ]
 }
