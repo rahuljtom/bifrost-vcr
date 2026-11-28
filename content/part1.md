@@ -56,10 +56,10 @@ I make two videos of each type, 16 in all. I keep the top two or three. If a typ
 # These are my own ideas, and where each one stands.
 
 - **Blr Metro Takes.** Subway Takes, filmed on the metro. In the test.
-- **"Who Approved This?" skits.** A funny office show about AI that nobody approved. In the test.
+- **"Who Approved This?" skits.** A funny, office-style show about decisions nobody approved and the confusion that follows, filmed like an office. In the test.
 - **The founders' story.** A 30-minute talk, cut into posts. Within the first 30 days, if they agree.
 - **A reverse pitch.** A direct video that says "switch to Bifrost" and lists its best points. Later.
-- **A QR poster in Koramangala.** "Scan the QR or they'll fire me." Needs a budget.
+- **A QR poster in Koramangala.** Plain white, our colours, one line and nothing else: "hi im the intern and this was very expensive pls scan the qr or they'll fire me". Needs a budget.
 - **Small dinners by invitation.** Eight seats, one job type at each seat. After the first small room.
 - **Event after-movies.** A 60-second film of each event, posted within 2 days.
 
