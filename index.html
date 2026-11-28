@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bifrost growth plan</title>
+  <meta name="description" content="A growth plan for Bifrost, shown on a small TV with a VCR and a rack of tapes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="studio" id="studio">
+    <header class="head">
+      <h1 id="h1">Bifrost growth plan</h1>
+      <p class="subtitle" id="subtitle">Pick a tape. Space for next.</p>
+      <p class="hint" id="hint"></p>
+    </header>
+
+    <section class="scene">
+      <nav class="rack" id="rack" aria-label="Tapes"></nav>
+
+      <div class="tvwrap" id="tvwrap">
+        <div class="tv">
+          <div class="bezel">
+            <div class="tvscreen" id="tvscreen">
+              <div class="tvtext" id="tvtext"><b>NO TAPE</b></div>
+            </div>
+          </div>
+          <div class="tvside"><i class="knob"></i><i class="knob"></i><span class="grille"></span></div>
+        </div>
+        <div class="vcr">
+          <div class="slot" id="slot"><div class="slottape" id="slottape"></div></div>
+          <div class="vdisplay" id="vdisplay">--:--</div>
+          <div class="vbtns"><i></i><i></i><i></i></div>
+        </div>
+        <div class="feet"><i></i><i></i></div>
+      </div>
+    </section>
+
+    <p class="notice" id="notice" hidden></p>
+  </main>
+
+  <div class="player" id="player" aria-hidden="true">
+    <div class="stage" id="stage">
+      <div class="canvas" id="canvas">
+        <div class="kicker" id="kicker"></div>
+        <h2 class="title" id="title"></h2>
+        <div class="rule"></div>
+        <div class="content" id="content"></div>
+        <div class="foot" id="foot"></div>
+      </div>
+      <div class="videobox" id="videobox">
+        <video id="video" controls playsinline preload="metadata"></video>
+        <div class="placeholder" id="placeholder"><b>VIDEO FILE MISSING</b><code id="missingfile"></code><span>Add the file at that path and reload.</span></div>
+      </div>
+      <div class="counter" id="counter"></div>
+      <div class="more" id="more">↓ more</div>
+      <div class="notes" id="notes"><b>NOTES</b><p id="notesText"></p></div>
+      <div class="loading" id="loading"><b>LOADING</b></div>
+    </div>
+    <div class="crt" id="crt"></div>
+    <div class="touch" id="touch">
+      <button data-act="prev" aria-label="Previous">◀</button>
+      <button data-act="next" aria-label="Next">▶</button>
+      <button data-act="eject" aria-label="Eject">⏏</button>
+    </div>
+  </div>
+
+  <script src="md.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

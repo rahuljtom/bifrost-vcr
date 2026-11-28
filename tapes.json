@@ -1,0 +1,34 @@
+{
+  "title": "Bifrost growth plan",
+  "subtitle": "The first 90 days",
+  "hint": "Pick a tape. Space for next. Esc to eject. F for fullscreen.",
+  "tapes": [
+    {
+      "key": 1,
+      "name": "THE PITCH",
+      "short": "PITCH",
+      "color": "#12202B",
+      "tag": "START HERE",
+      "type": "video",
+      "file": "assets/pitch.mp4"
+    },
+    {
+      "key": 2,
+      "name": "PART 1 \u00b7 THE PLAN",
+      "short": "PART 1",
+      "color": "#0F766E",
+      "type": "slides",
+      "source": "content/part1.md",
+      "split": "hr"
+    },
+    {
+      "key": 3,
+      "name": "PART 2 \u00b7 THE DETAIL",
+      "short": "PART 2",
+      "color": "#B08D3C",
+      "type": "doc",
+      "source": "content/part2.md",
+      "split": "h2"
+    }
+  ]
+}
