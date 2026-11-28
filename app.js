@@ -26,7 +26,7 @@
   function init(cfg) {
     state.tapes = cfg.tapes;
     if (cfg.title) { $("h1").textContent = cfg.title; document.title = cfg.title; }
-    if (cfg.subtitle) $("subtitle").textContent = cfg.subtitle;
+    if (cfg.subtitle !== undefined) $("subtitle").textContent = cfg.subtitle;
     els.hint.textContent = cfg.hint || "";
     cfg.tapes.forEach((t, i) => {
       const b = document.createElement("button");
