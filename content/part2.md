@@ -99,7 +99,7 @@ Kinso's keyword post shows 810 comments on 968 likes, as shown on screen. Anothe
 
 ## 6. Events
 
-**What already exists.** Maxim hosts events on Luma. One I opened is the Go + AI Meetup on Saturday 17 January, 10:00 to 13:00, at Maxim's Bengaluru office. It had free food and drinks, open sign-up ("Request to Join"), one open slot for a demo, short talks and time to meet people. A second event, the AI Evals Mixer on 21 May, showed up in search. I haven't opened it. I need the team to tell me how many people signed up, which companies came, and what happened after each event. I can't see that from outside.
+**What already exists.** Maxim hosts events on Luma. One is the Go + AI Meetup on Saturday 17 January, 10:00 to 13:00, at Maxim's Bengaluru office. It had free food and drinks, open sign-up ("Request to Join"), one open slot for a demo, short talks and time to meet people. I need the team to tell me how many people signed up, which companies came, and what happened after each event. I can't see that from outside.
 
 **Make the events work harder**
 
