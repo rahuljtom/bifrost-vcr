@@ -154,22 +154,24 @@ People like to share praise, and their audience then lands on our page. I'll kno
 - **Creators** have their own audience. I pay them a fixed fee plus a bonus for each person who starts using Bifrost.
 - **User-made videos** are short videos about Bifrost by small creators or developers, in their own voice, or clips cut from our long videos. They are paid for results. Cluely does this, as reported by [viral.app](https://viral.app/blog/insights/cluely-viral-strategy): 700+ people who cut clips, no fixed fee per video, and a bonus for every 1,000 views. Cluely's rate is not public.
 
-**What creators cost, as I found on 28 Nov.** These are guesses from agency and vendor blogs. They disagree by a lot. Real prices only come from quotes.
+**What creators cost.** These are guesses from agency and vendor blogs. They disagree and none shows real deal data. Real prices only come from quotes. Most of the data below is for general channels or for the US, so for an Indian developer channel I treat it as a starting point and ask each creator for a quote.
 
 | Who | Price found | Source |
 |---|---|---|
-| Small channels (about 1K to 10K subscribers), India tech | ₹2,000 to ₹15,000 per video | [FluxNote](https://fluxnote.io/guides/youtube-tech-channel-india-2026) |
-| Micro creators, India | ₹5,000 to ₹20,000 per sponsored video | [Base2Brand](https://www.base2brand.com/blog/how-much-do-youtubers-charge-for-promotion-in-india) |
-| 10K to 100K subscribers, India | ₹25,000 to about ₹2.1 lakh per video, higher for tech | [Bosswallah](https://bosswallah.com/blog/creator-hub/youtube-sponsorship-rates-2026-why-some-creators-get-paid-10x-more/) |
-| 50K to 100K subscribers, India tech | ₹30,000 to ₹1.5 lakh | [FluxNote](https://fluxnote.io/guides/youtube-tech-channel-india-2026) |
-| A 60 to 90 second part inside a mid-sized channel's video | ₹2 to 6 lakh | [Grynow](https://www.grynow.in/blog/influencer-marketing-cost-in-india.html) |
-| Shorts, small channels | $75 to $350, one flat price | [FluxNote](https://fluxnote.io/guides/youtube-shorts-sponsorship-rates-small-channels) |
-| US or UK audience | About 20 to 50% more than an Indian audience | Bosswallah |
+| YouTube channels for developer tools and B2B software (the audience we want) | $40 to $80 for every 1,000 views of the video. For example, a 120K-subscriber developer channel with about 20,500 views a video comes to about $1,025 at $50 | [OutlierKit](https://outlierkit.com/resources/youtube-sponsorship-rates/), [Lemniscate](https://lemniagency.com/articles/youtube-sponsorship-rates-pricing-guide-2026) |
+| YouTube channels with 10K to 100K subscribers (mostly US) | $200 to $1,500 for a short mention inside a video, $1,000 to $5,000 for a full video | [OutlierKit](https://outlierkit.com/resources/youtube-sponsorship-rates/) |
+| LinkedIn creators with 5K to 100K followers (tech and software) | $250 to $4,500 per post, more for video | [Launchpoint](https://www.launchpointhq.com/guides/rates/how-much-do-tech-linkedin-creators-charge) |
+| LinkedIn tech creators | About $800 per post (range $500 to $2,300), from a small sample | [Favikon](https://www.favikon.com/blog/the-complete-b2b-influencer-pricing-guide-2026-benchmarks-geography-industry-format) |
+| LinkedIn creators in India, 30K to 100K followers | ₹40,000 to ₹2.5 lakh per sponsored post | [Grynow](https://www.grynow.in/blog/influencer-marketing-cost-in-india.html) |
+| Sponsored posts in India, all topics | About $155 in the middle of one survey, against $500 in the US | [Favikon](https://www.favikon.com/blog/the-complete-b2b-influencer-pricing-guide-2026-benchmarks-geography-industry-format) |
+| YouTube in India, all topics, 10K to 100K subscribers | ₹5,000 to ₹20,000 (small) up to about ₹25,000 (mid) per sponsored video. The page is from Dec 2024 | [Base2Brand](https://www.base2brand.com/blog/how-much-do-youtubers-charge-for-promotion-in-india) |
+| A 60 to 90 second part inside a mid-sized Indian channel's video | ₹2 to 6 lakh | [Grynow](https://www.grynow.in/blog/influencer-marketing-cost-in-india.html) |
 | Composio (pays for results) | $5 for each person who starts, then $20, $80 and $250 at 10, 25 and 50 conversions | [Partner page](https://partners.dub.co/composio-dev) |
 | Cluely (pays for results) | $0 per video, plus a bonus for every 1,000 views | Roy Lee, as [reported](https://viral.app/blog/insights/cluely-viral-strategy) |
-| Wispr Flow (pays for results) | A guaranteed base amount plus results | A creator's video |
+| Wispr Flow (pays for results) | A guaranteed base amount plus results | [A creator's video](https://www.instagram.com/reel/Dec83EZvIgw/) |
 
-These rates come from general and consumer-tech channels (phones, gadgets). Developer and AI channels have fewer viewers and are probably priced differently, so I use these only as a rough ceiling and ask each creator for a quote. The FluxNote pages are written by a vendor that sells creator tools, and the pages disagree with each other.
+I left out price pages about phone and gadget channels, because they don't describe a developer audience. All the price pages above are written by companies that sell creator or video services.
+
 
 What I'd offer: a fixed fee in the lower range plus a bonus for each start. Before I send any message, I get a spending limit from the team.
 
