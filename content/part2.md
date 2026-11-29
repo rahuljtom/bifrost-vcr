@@ -66,7 +66,7 @@ Kinso's keyword post shows 810 comments on 968 likes, as shown on screen. Anothe
 | Animated explainer | My notebook | Build trust | Saves and follows |
 | Honest conversation ("3 questions that can change your ...") | Two conversation videos | Build trust | Replies and follows |
 
-**Why a test and not a pick.** Cluely, as reported, posts a lot and expects most posts to flop, because a few hits carry the rest. I can't tell in advance which type suits a gateway, so I let the numbers choose. Two videos of each type is a small test, so it gives a hint, not proof. A video can also lose because of its topic or its first line. So winners get six more tries before I trust them.
+**Why a test and not a pick.** Cluely, as reported by [viral.app](https://viral.app/blog/insights/cluely-viral-strategy), posts a lot and expects most posts to flop, because a few hits carry the rest. I can't tell in advance which type suits a gateway, so I let the numbers choose. Two videos of each type is a small test, so it gives a hint, not proof. A video can also lose because of its topic or its first line. So winners get six more tries before I trust them.
 
 **How each one is made**
 
@@ -79,7 +79,7 @@ Kinso's keyword post shows 810 comments on 968 likes, as shown on screen. Anothe
 - **Animated explainer.** 45 to 60 seconds on one topic, like what an MCP tool call is, or what happens when a provider goes down. A Maxim engineer checks every fact.
 - **Honest conversation.** A platform lead, a security lead and an engineer. Three questions each, no sales pitch, 30 minutes recorded.
 
-**Who does what.** Cluely's co-founder has said startups fail at viral content because engineers make it, as reported. So I make the first line and the edit, and an engineer checks the facts before anything is posted.
+**Who does what.** Cluely's co-founder has said startups fail at viral content because engineers make it, as reported by [TechCrunch](https://techcrunch.com/2025/10/29/cluelys-roy-lee-on-the-ragebait-strategy-for-startup-marketing). So I make the first line and the edit, and an engineer checks the facts before anything is posted.
 
 **How I pick the winners**
 
@@ -99,7 +99,7 @@ Kinso's keyword post shows 810 comments on 968 likes, as shown on screen. Anothe
 
 ## 6. Events
 
-**What already exists.** Maxim hosts events on Luma. One I opened is the Go + AI Meetup on Saturday 17 January, 10:00 to 13:00, at Maxim's Bengaluru office. It had free food and drinks, open sign-up ("Request to Join"), one open slot for a demo, short talks and time to meet people. I checked this on 28 Nov. A second event, the AI Evals Mixer on 21 May, showed up in search. I haven't opened it. I need the team to tell me how many people signed up, which companies came, and what happened after each event. I can't see that from outside.
+**What already exists.** Maxim hosts events on Luma. One I opened is the Go + AI Meetup on Saturday 17 January, 10:00 to 13:00, at Maxim's Bengaluru office. It had free food and drinks, open sign-up ("Request to Join"), one open slot for a demo, short talks and time to meet people. A second event, the AI Evals Mixer on 21 May, showed up in search. I haven't opened it. I need the team to tell me how many people signed up, which companies came, and what happened after each event. I can't see that from outside.
 
 **Make the events work harder**
 
@@ -117,8 +117,8 @@ Kinso's keyword post shows 810 comments on 968 likes, as shown on screen. Anothe
 |---|---|---|
 | Migration clinic (2 hours) | Bring one service that talks to a model provider. A Bifrost engineer helps you move it in the room | People leave with it running, not a sales pitch. I get real first requests and clips of the moment it works |
 | Small table talk for platform and security people (10 to 12 people, by application, 2 from Bifrost) | Three questions at each table, no slides. What is said stays in the room | I hear the real worries, get the people who sign off into one room, and send each guest a one-page note |
-| Breakfast at a big conference (7 to 8 am, 10 to 15 people, by application) at MLDS '27 in Bengaluru, 25 to 26 February 2027, and RSAC '27 in San Francisco, 5 to 8 April 2027 | A quiet breakfast, no sponsoring | I reach the same people a sponsor would, for much less. MLDS falls inside my 90 days, so I send invites about 30 days before. RSAC comes after. I checked both dates on 28 Nov |
-| Shared happy hour with companies that aren't competitors | Seven companies did this around KubeCon '25 in Amsterdam, on Luma. This is from earlier research and I have not re-checked it | We share the room and the cost |
+| Breakfast at a big conference (7 to 8 am, 10 to 15 people, by application) at MLDS '27 in Bengaluru, 25 to 26 February 2027, and RSAC '27 in San Francisco, 5 to 8 April 2027 | A quiet breakfast, no sponsoring | I reach the same people a sponsor would, for much less. MLDS falls inside my 90 days, so I send invites about 30 days before. RSAC comes after. |
+| Shared happy hour with companies that aren't competitors | Seven companies did this at KubeCon Europe in Amsterdam, 23 to 26 March 2026, on Luma: Rootly, Cloudsmith, Embrace, Kusari, Pulumi, Twingate and Checkly ([event page](https://luma.com/w6caiiiz)) | We share the room and the cost |
 
 **The overall goal.** Get the right people, by company, into small rooms. Turn every room into content (an after-movie, three clips, a one-page note) and a list of who came. I count guests from companies we care about, follow-up talks that happen, and people who showed interest because of the room.
 
@@ -152,7 +152,7 @@ People like to share praise, and their audience then lands on our page. I'll kno
 **Two groups, not one.**
 
 - **Creators** have their own audience. I pay them a fixed fee plus a bonus for each person who starts using Bifrost.
-- **User-made videos** are short videos about Bifrost by small creators or developers, in their own voice, or clips cut from our long videos. They are paid for results. Cluely does this, as reported: 700+ people who cut clips, no fixed fee per video, and a bonus for every 1,000 views. Cluely's rate is not public.
+- **User-made videos** are short videos about Bifrost by small creators or developers, in their own voice, or clips cut from our long videos. They are paid for results. Cluely does this, as reported by [viral.app](https://viral.app/blog/insights/cluely-viral-strategy): 700+ people who cut clips, no fixed fee per video, and a bonus for every 1,000 views. Cluely's rate is not public.
 
 **What creators cost, as I found on 28 Nov.** These are guesses from agency and vendor blogs. They disagree by a lot. Real prices only come from quotes.
 
@@ -165,9 +165,11 @@ People like to share praise, and their audience then lands on our page. I'll kno
 | A 60 to 90 second part inside a mid-sized channel's video | ₹2 to 6 lakh | [Grynow](https://www.grynow.in/blog/influencer-marketing-cost-in-india.html) |
 | Shorts, small channels | $75 to $350, one flat price | [FluxNote](https://fluxnote.io/guides/youtube-shorts-sponsorship-rates-small-channels) |
 | US or UK audience | About 20 to 50% more than an Indian audience | Bosswallah |
-| Composio (pays for results) | $5 for each person who starts, then $20, $80 and $250 at 10, 25 and 50 conversions | [Partner page, checked 28 Nov](https://partners.dub.co/composio-dev) |
+| Composio (pays for results) | $5 for each person who starts, then $20, $80 and $250 at 10, 25 and 50 conversions | [Partner page](https://partners.dub.co/composio-dev) |
 | Cluely (pays for results) | $0 per video, plus a bonus for every 1,000 views | Roy Lee, as [reported](https://viral.app/blog/insights/cluely-viral-strategy) |
 | Wispr Flow (pays for results) | A guaranteed base amount plus results | A creator's video |
+
+These rates come from general and consumer-tech channels (phones, gadgets). Developer and AI channels have fewer viewers and are probably priced differently, so I use these only as a rough ceiling and ask each creator for a quote. The FluxNote pages are written by a vendor that sells creator tools, and the pages disagree with each other.
 
 What I'd offer: a fixed fee in the lower range plus a bonus for each start. Before I send any message, I get a spending limit from the team.
 
@@ -175,7 +177,7 @@ What I'd offer: a fixed fee in the lower range plus a bonus for each start. Befo
 
 **People I could contact.** I have not contacted any of them yet. I read their public pages on 28 Nov. I haven't re-checked follower counts or how many people engage, I left out Hindi-first creators, and I'd watch a few of their videos before I write to anyone.
 
-- **Established creators who take briefs and will want a fixed fee:** Vaibhav Sisinty (AI and software demos, already works with sponsors); Harshad, @codewithharshad (running a paid software campaign now, in Bengaluru according to a listing); Saptarshi Prakash (Bengaluru, tool tutorials, brand partnerships); Hitesh Choudhary (English developer channel); Arpit Bhayani and Gaurav Sen (trusted by engineers, no sponsors seen, so harder to land).
+- **Established creators who take briefs and will want a fixed fee:** Vaibhav Sisinty (AI and software demos, already works with sponsors); Harshad, [@codewithharshad](https://www.instagram.com/codewithharshad/) (his Instagram bio link carries a paid-campaign tag from Nov 2026; I have not confirmed his city); Saptarshi Prakash (Bengaluru, tool tutorials, brand partnerships); Hitesh Choudhary (English developer channel); Arpit Bhayani and Gaurav Sen (trusted by engineers, no sponsors seen, so harder to land).
 - **US creators who suit AI builders more than big-company buyers:** Theo (t3.gg), Jason Yeager (mytechceo), Riley Brown.
 - **From my notebook, closest to our buyers:** Surya Kunju (enterprise and cloud AI), CloudSecurityGuy (AI security and rules), CloudDevOpsWithAna (platform engineering), Aishwarya Srinivasan (agent design and cost), TechExplainedByKP (AI security and policy), developertimeline (sketches).
 - **Small accounts that get far more views than they have followers.** They are likely cheap and fine with pay for results: not.quite.sorted, tech_xplorer_giri, ugcwithshiw, pratimauniugc, flick_23 (a Bengaluru YouTube channel), rohit_beria.
@@ -193,17 +195,17 @@ What I'd offer: a fixed fee in the lower range plus a bonus for each start. Befo
 
 ## 9. Ideas borrowed from other startups
 
-This comes from my notes, short videos and news coverage. I have not re-checked it unless I say so.
+Each row links its source where I have one.
 
 | Startup | What they did | What I take for Bifrost, and how |
 |---|---|---|
-| Cluely | Pays 700+ people to cut clips, a bonus for every 1,000 views and no fixed fee, as Roy Lee has said. Posts a lot and expects most posts to flop. Stirs up anger on purpose. Housed 60+ creators in San Francisco. Made an office-comedy series. Told a founder story. Shared news the day after a video got a lot of views. Made hiring-post videos | **Clips:** the pilot for user-made videos, paid for results. **Volume:** the eight-type test and the three-misses rule. **Anger:** I don't copy it, because big-company buyers don't want it. I take one sharp first line for each video. **Creator house:** on the back burner. **Skits and founder story:** in the plan. **Timing news:** I need a release calendar from the team |
-| Composio | Pays $5 for each person who starts, plus bonuses. "Started" means a first tool call. I checked this on 28 Nov | The creator bonus. For us, "starts using" is the first real request through a Bifrost key |
+| Cluely | Pays 700+ people to cut clips, a bonus for every 1,000 views and no fixed fee, as Roy Lee has said ([viral.app](https://viral.app/blog/insights/cluely-viral-strategy), [TechCrunch](https://techcrunch.com/2025/10/29/cluelys-roy-lee-on-the-ragebait-strategy-for-startup-marketing)). Posts a lot and expects most posts to flop. Stirs up anger on purpose. Housed 60+ creators in San Francisco. Made an office-comedy series. Told a founder story. Shared news the day after a video got a lot of views. Made hiring-post videos | **Clips:** the pilot for user-made videos, paid for results. **Volume:** the eight-type test and the three-misses rule. **Anger:** I don't copy it, because big-company buyers don't want it. I take one sharp first line for each video. **Creator house:** on the back burner. **Skits and founder story:** in the plan. **Timing news:** I need a release calendar from the team |
+| Composio | Pays $5 for each person who starts, plus bonuses. "Started" means a first tool call | The creator bonus. For us, "starts using" is the first real request through a Bifrost key |
 | Wispr Flow | Pays creators a base amount plus results. Gives a referral reward only after the friend does the real thing. Its CEO films a day in the life | Rewards after each step, if the team agrees. A brief with a direction, not a script. An engineer's day in the life |
-| Kinso | Team members post behind-the-scenes clips, skits and a co-founder Q&A, with a comment word | Three people on the team post. I use the comment word at the end of videos |
+| Kinso | Team members post behind-the-scenes clips, skits and a co-founder Q&A, with a comment word ([Instagram](https://www.instagram.com/kinso.app/)) | Three people on the team post. I use the comment word at the end of videos |
 | Blacksmith | Made switching a one-line change | The idea I sell: try it next to what you have, change one line, switch back if you don't like it |
 | Clay | Reaches out because of signals, not cold lists | I only message people who showed interest in us |
-| Vercel, SignalFire | Small dinners, one job type at each seat, fast follow-up | Small rooms by application, with a note after each |
+| Vercel, SignalFire | Small dinners, one job type at each seat, fast follow-up ([Vercel dinner on Luma](https://luma.com/qazlpmld)) | Small rooms by application, with a note after each |
 
 ![Still from a reel by @gannonbreslin on Instagram](assets/stills/17_wispr-creator-whiteboard.jpg "https://www.instagram.com/reel/Dec83EZvIgw/")
 
@@ -211,14 +213,14 @@ This comes from my notes, short videos and news coverage. I have not re-checked 
 
 These are good ideas I'm holding for now. Each one has a reason.
 
-- **Thought-leader ads** (paying to boost an employee's post). LinkedIn sells this as an ad format. You sponsor a person's post through an ad campaign, and that person has to say yes. So it needs an ad account and a budget. I wait until a post has already done well on its own, because I shouldn't pay to boost something unproven. I checked this on 28 Nov.
+- **Thought-leader ads** (paying to boost an employee's post). LinkedIn sells this as an ad format. You sponsor a person's post through an ad campaign, and that person has to say yes. So it needs an ad account and a budget. I wait until a post has already done well on its own, because I shouldn't pay to boost something unproven.
 - **Founder-only content.** One account reaches one audience. I use several voices, and the founders join if they want to.
 - **Ads before we have winners.** Money should go behind something that already works. The 30-day test finds those first.
 - **X as the main channel.** I keep a presence, but buyers at large companies are on LinkedIn.
 - **Links on Reddit.** Moderators limit links. I'd read it for questions, not post links.
 - **Generic articles.** Maxim already has an article engine. I add pieces that have a test as proof.
 - **Paying to sponsor conferences.** It costs a lot. A breakfast and a shared happy hour at two events reach the same people for less.
-- **A house for creators.** Cluely has 60+ creators living in San Francisco, as reported. It costs too much, and I'd rather start with choices we can decide on now.
+- **A house for creators.** Cluely has 60+ creators living in San Francisco, as reported by [TechCrunch](https://techcrunch.com/2025/10/29/cluelys-roy-lee-on-the-ragebait-strategy-for-startup-marketing). It costs too much, and I'd rather start with choices we can decide on now.
 
 ![Screenshot of business.linkedin.com, captured 28 Nov 2026](assets/stills/19_proof_linkedin-thought-leader-ads.png "https://business.linkedin.com/advertise/ads/sponsored-content/thought-leader-ads")
 
@@ -229,10 +231,10 @@ These are good ideas I'm holding for now. Each one has a reason.
 | **Founder video messages.** A founder records 60 seconds on screen for one person at a target company who showed interest | It takes founder time, and it only works for people who showed interest | The team agrees, and the comment loop is bringing in people who showed interest |
 | **A reverse pitch.** A direct video and page that says "switch to Bifrost" and lists its best points and best-known features | Every strength I list must be true and have a source | The team gives me one agreed list of facts |
 | **A QR poster or billboard** in a place like Koramangala. Plain white background, our colours, one line and nothing else except the QR: "hi im the intern and this was very expensive pls scan the qr or they'll fire me". The QR opens a page that counts scans | It costs money and it is a brand decision | The team approves a quote, and the page can count scans |
-| **A plan for conference time.** A speaker breakfast before the keynotes (7 to 8 am, 10 to 15 people by application); a shared happy hour; a "who's hosting what" page, with Luma collecting the sign-ups and an "add your event" form. MLDS '27 is in Bengaluru, NIMHANS Convention Centre, 25 to 26 February 2027. RSAC '27 is in San Francisco, Moscone Center, 5 to 8 April 2027. I checked both dates on 28 Nov | It needs the first events to work, and the team's OK | The small table talk fills up |
+| **A plan for conference time.** A speaker breakfast before the keynotes (7 to 8 am, 10 to 15 people by application); a shared happy hour; a "who's hosting what" page, with Luma collecting the sign-ups and an "add your event" form. MLDS '27 is in Bengaluru, NIMHANS Convention Centre, 25 to 26 February 2027. RSAC '27 is in San Francisco, Moscone Center, 5 to 8 April 2027 | It needs the first events to work, and the team's OK | The small table talk fills up |
 | **Dinners by invitation.** Eight seats, one job type at each seat, fast follow-up. Vercel and SignalFire do this | It costs money for each person | A small table talk shows that invites work |
 | **A content tool.** I drop in any long video. The tool drafts posts and cuts short clips for each channel (LinkedIn, YouTube titles, X, a newsletter item), and follows a style setting I make for each channel. Three files keep it honest: claims.md (every number we're allowed to use, with a link), banned.md (what we never say), and style.md (the voice and first lines for each channel). A second check blocks any number with no source. A person approves everything before it posts | The claims file has to come first, because Maxim's own pages disagree on some numbers | The team gives me one agreed list of facts |
-| **Hiring-post videos** ("we are hiring a person to ..."). Cluely does this | I'm not sure they're worth it | Maxim is hiring. I'd test it once |
+| **Hiring-post videos** ("we are hiring a person to ..."). Cluely does this ([TechCrunch](https://techcrunch.com/2025/10/29/cluelys-roy-lee-on-the-ragebait-strategy-for-startup-marketing)) | I'm not sure they're worth it | Maxim is hiring. I'd test it once |
 | **Jumping on a trending sketch** | It's a gamble | The skits have found their voice. I'd try once |
 | **The "$1 vs $1,000" video style**, used for switching a tool | I need a video style that already works | The 30-day test shows what works |
 | **Sharing news the day after a video does well** | I need a release calendar | The team shares one |
@@ -271,7 +273,7 @@ These are good ideas I'm holding for now. Each one has a reason.
 - **Send invites for a breakfast at MLDS** (Bengaluru, 25 to 26 February 2027) about 30 days before. RSAC (5 to 8 April 2027) comes after the 90 days.
 - **Stop what didn't help.** I compare the eight numbers with my starting numbers and write one page: what to grow, change or stop, for each video type and platform.
 
-**How much can one person do?** This is one person's work only if Maxim colleagues appear on camera. If they don't, I cut down to street interviews, the list video, search pieces and one event.
+**How much can I do?** I can do this alone only if Maxim colleagues appear on camera. If they don't, I cut down to street interviews, the list video, search pieces and one event.
 
 ## 13. What I measure
 
@@ -282,6 +284,8 @@ These are good ideas I'm holding for now. Each one has a reason.
 - **Events:** guests from companies we care about, follow-up talks, and people who showed interest because of the room.
 
 **The one number I'm trying to move:** companies, not people, that send traffic through Bifrost steadily for 14 days or more (number 4 below). The first count is my starting point. I set the goal with the team once I have it.
+
+**How I count it.** I don't know yet what Bifrost records. I ask the team three things: does a request carry a key or workspace I can tie to a company, can the team match that company to an email domain or account, and does a self-hosted Bifrost report anything back at all. If it doesn't, I can only count companies the team can see (hosted users, trials, and people who share their setup), and I say so instead of guessing. "Steady" means requests on 14 days in a row, or on at least 10 of 14 days, which I agree with the team. A company counts once, however many people in it use Bifrost.
 
 **When I stop something.** A video type stops after it falls below average three times in a row. A creator stops if nobody has it running at 60 days.
 

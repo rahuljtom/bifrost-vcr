@@ -63,7 +63,7 @@ I make two videos of each type, 16 in all. I keep the top two or three. If a typ
 - **Small dinners by invitation.** Eight seats, one job type at each seat. After the first small room.
 - **Event after-movies.** A 60-second film of each event, posted within 2 days.
 
-Other startups already use Kinso's team videos and Vercel's dinners. That comes from my own research and I have not re-checked it. The rest are mine and not tested yet.
+Other startups already use [Kinso's team videos](https://www.instagram.com/kinso.app/) and [Vercel's dinners](https://luma.com/qazlpmld). The rest are mine and not tested yet.
 
 <!-- notes: The ones marked "in the test" start in the first 7 days. The rest wait for a trigger, listed in Part 2 under other ideas. -->
 
@@ -75,7 +75,7 @@ Other startups already use Kinso's team videos and Vercel's dinners. That comes 
 - I send a one-page brief that gives a direction, not a script.
 - I pay a fixed fee plus a bonus each time someone starts using Bifrost. "Starts" means their first real request through a Bifrost key.
 - At 60 days I stop if nobody has it running.
-- **What other startups do.** Composio pays $5 for each person who starts using it. Wispr Flow pays creators a base amount plus results. Cluely pays people who cut clips a bonus for every 1,000 views, as reported.
+- **What other startups do.** Composio pays $5 for each person who starts using it. Wispr Flow pays creators a base amount plus results. Cluely pays people who cut clips a bonus for every 1,000 views, as reported by [viral.app](https://viral.app/blog/insights/cluely-viral-strategy).
 
 ![Screenshot of partners.dub.co/composio-dev, captured 28 Nov 2026](assets/stills/13_proof_composio-partner-page.png "https://partners.dub.co/composio-dev")
 
