@@ -177,7 +177,7 @@ What I'd offer: a fixed fee in the lower range plus a bonus for each start. Befo
 
 ![Screenshot of partners.dub.co/composio-dev, captured 28 Nov 2026](assets/stills/13_proof_composio-partner-page.png "https://partners.dub.co/composio-dev")
 
-**People I could contact.** I have not contacted any of them yet. I read their public pages on 28 Nov. I haven't re-checked follower counts or how many people engage, I left out Hindi-first creators, and I'd watch a few of their videos before I write to anyone.
+**People I could contact.** I have not contacted any of them yet. I left out Hindi-first creators, and I'd watch a few of their videos before I write to anyone.
 
 - **Established creators who take briefs and will want a fixed fee:** Vaibhav Sisinty (AI and software demos, already works with sponsors); Harshad, [@codewithharshad](https://www.instagram.com/codewithharshad/) (his Instagram bio link carries a paid-campaign tag from Nov 2026; I have not confirmed his city); Saptarshi Prakash (Bengaluru, tool tutorials, brand partnerships); Hitesh Choudhary (English developer channel); Arpit Bhayani and Gaurav Sen (trusted by engineers, no sponsors seen, so harder to land).
 - **US creators who suit AI builders more than big-company buyers:** Theo (t3.gg), Jason Yeager (mytechceo), Riley Brown.
